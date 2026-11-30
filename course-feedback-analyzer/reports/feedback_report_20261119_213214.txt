@@ -1,0 +1,77 @@
+==============================================================================
+                        COURSE FEEDBACK SUMMARY REPORT                        
+==============================================================================
+Generated on : 2026-11-19 21:32:14
+Course filter: All courses
+Faculty filter: All faculty
+
+1. OVERALL SUMMARY
+------------------------------------------------------------------------------
+Total feedback submissions : 30
+Average course rating      : 3.60 / 5
+Average teaching rating    : 3.73 / 5
+Average content rating     : 3.63 / 5
+Overall average rating     : 3.66 / 5
+Highest-rated course       : Python Programming (4.61)
+Lowest-rated course        : Engineering Mathematics III (2.33)
+Positive / Neutral / Negative feedback : 16 / 8 / 6
+
+2. COURSE-WISE RATINGS
+------------------------------------------------------------------------------
+Course                       Submissions  Avg Course Rating  Avg Teaching Rating  Avg Content Rating  Overall Average
+---------------------------  -----------  -----------------  -------------------  ------------------  ---------------
+Python Programming           6            4.67               4.67                 4.50                4.61
+Data Structures              6            4.17               4.50                 3.83                4.17
+Database Management Systems  5            4.00               4.00                 4.40                4.13
+Operating Systems            6            3.33               3.50                 3.17                3.33
+Engineering Mathematics III  7            2.14               2.29                 2.57                2.33
+
+3. FACULTY-WISE SUMMARY
+------------------------------------------------------------------------------
+Faculty            Submissions  Avg Teaching Rating  Overall Average  Positive  Negative
+-----------------  -----------  -------------------  ---------------  --------  --------
+Ms. Priya Nair     6            4.67                 4.61             6         0
+Dr. Ramesh Kumar   6            4.50                 4.17             4         0
+Prof. Kavitha Rao  5            4.00                 4.13             4         0
+Prof. Anil Mehta   6            3.50                 3.33             2         1
+Dr. Suresh Iyer    7            2.29                 2.33             0         5
+
+4. COMMON FEEDBACK THEMES (number of comments mentioning each)
+------------------------------------------------------------------------------
+  Teaching & explanations          19
+  Examples & practice              15
+  Labs & practical work            13
+  Notes & study material           9
+  Doubt support & interaction      7
+  Pace of teaching                 5
+  Assignments & workload           4
+  Exams & evaluation               3
+  Real-world relevance             2
+
+5. MOST FREQUENT WORDS AND PHRASES
+------------------------------------------------------------------------------
+  Keywords: examples (11), good (10), lab (9), sessions (7), lectures (6), clear (5), problems (4), practice (4), explained (4), explanations (4)
+  Phrases : "practice problems" (4), "good examples" (4), "clear explanations" (4), "solved examples" (4), "lab sessions" (3), "lectures rushed" (3), "tutorial sessions" (3), "lab programs" (3), "clearly good" (2), "concepts explained" (2)
+
+6. COMMON STUDENT SUGGESTIONS
+------------------------------------------------------------------------------
+  practice problems                mentioned 4 times
+  solved examples                  mentioned 4 times
+  lab programs                     mentioned 3 times
+  tutorial sessions                mentioned 2 times
+  programs explained               mentioned 2 times
+  practical demonstrations         mentioned 2 times
+  coding exercises                 mentioned 2 times
+  Sample suggestions:
+    - Please add more practice problems on trees.  [Data Structures]
+    - More practice problems would help before exams.  [Data Structures]
+    - Please slow down for difficult topics.  [Data Structures]
+    - Should give more time for assignments.  [Data Structures]
+    - Please add more practice problems on recursion.  [Data Structures]
+    - Would like more case studies from industry.  [Database Management Systems]
+    - More examples needed for normalization.  [Database Management Systems]
+    - Notes could be shared before the lecture.  [Database Management Systems]
+
+==============================================================================
+                                End of report                                 
+==============================================================================

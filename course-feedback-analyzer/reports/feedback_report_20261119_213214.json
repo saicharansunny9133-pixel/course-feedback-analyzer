@@ -1,0 +1,486 @@
+{
+  "title": "Course Feedback Summary Report",
+  "generated_at": "2026-11-19 21:32:14",
+  "filters": {
+    "course": "All courses",
+    "faculty": "All faculty"
+  },
+  "analysis": {
+    "total": 30,
+    "avg_course_rating": 3.6,
+    "avg_teaching_rating": 3.73,
+    "avg_content_rating": 3.63,
+    "overall_average": 3.66,
+    "highest_rated_course": {
+      "Course": "Python Programming",
+      "Faculty": "Ms. Priya Nair",
+      "Submissions": 6,
+      "Avg Course Rating": 4.67,
+      "Avg Teaching Rating": 4.67,
+      "Avg Content Rating": 4.5,
+      "Overall Average": 4.61,
+      "Positive": 6,
+      "Negative": 0
+    },
+    "lowest_rated_course": {
+      "Course": "Engineering Mathematics III",
+      "Faculty": "Dr. Suresh Iyer",
+      "Submissions": 7,
+      "Avg Course Rating": 2.14,
+      "Avg Teaching Rating": 2.29,
+      "Avg Content Rating": 2.57,
+      "Overall Average": 2.33,
+      "Positive": 0,
+      "Negative": 5
+    },
+    "course_summary": [
+      {
+        "Course": "Python Programming",
+        "Faculty": "Ms. Priya Nair",
+        "Submissions": 6,
+        "Avg Course Rating": 4.67,
+        "Avg Teaching Rating": 4.67,
+        "Avg Content Rating": 4.5,
+        "Overall Average": 4.61,
+        "Positive": 6,
+        "Negative": 0
+      },
+      {
+        "Course": "Data Structures",
+        "Faculty": "Dr. Ramesh Kumar",
+        "Submissions": 6,
+        "Avg Course Rating": 4.17,
+        "Avg Teaching Rating": 4.5,
+        "Avg Content Rating": 3.83,
+        "Overall Average": 4.17,
+        "Positive": 4,
+        "Negative": 0
+      },
+      {
+        "Course": "Database Management Systems",
+        "Faculty": "Prof. Kavitha Rao",
+        "Submissions": 5,
+        "Avg Course Rating": 4.0,
+        "Avg Teaching Rating": 4.0,
+        "Avg Content Rating": 4.4,
+        "Overall Average": 4.13,
+        "Positive": 4,
+        "Negative": 0
+      },
+      {
+        "Course": "Operating Systems",
+        "Faculty": "Prof. Anil Mehta",
+        "Submissions": 6,
+        "Avg Course Rating": 3.33,
+        "Avg Teaching Rating": 3.5,
+        "Avg Content Rating": 3.17,
+        "Overall Average": 3.33,
+        "Positive": 2,
+        "Negative": 1
+      },
+      {
+        "Course": "Engineering Mathematics III",
+        "Faculty": "Dr. Suresh Iyer",
+        "Submissions": 7,
+        "Avg Course Rating": 2.14,
+        "Avg Teaching Rating": 2.29,
+        "Avg Content Rating": 2.57,
+        "Overall Average": 2.33,
+        "Positive": 0,
+        "Negative": 5
+      }
+    ],
+    "faculty_summary": [
+      {
+        "Faculty": "Ms. Priya Nair",
+        "Courses": "Python Programming",
+        "Submissions": 6,
+        "Avg Teaching Rating": 4.67,
+        "Overall Average": 4.61,
+        "Positive": 6,
+        "Negative": 0,
+        "Most Discussed Theme": "Teaching & explanations"
+      },
+      {
+        "Faculty": "Dr. Ramesh Kumar",
+        "Courses": "Data Structures",
+        "Submissions": 6,
+        "Avg Teaching Rating": 4.5,
+        "Overall Average": 4.17,
+        "Positive": 4,
+        "Negative": 0,
+        "Most Discussed Theme": "Teaching & explanations"
+      },
+      {
+        "Faculty": "Prof. Kavitha Rao",
+        "Courses": "Database Management Systems",
+        "Submissions": 5,
+        "Avg Teaching Rating": 4.0,
+        "Overall Average": 4.13,
+        "Positive": 4,
+        "Negative": 0,
+        "Most Discussed Theme": "Labs & practical work"
+      },
+      {
+        "Faculty": "Prof. Anil Mehta",
+        "Courses": "Operating Systems",
+        "Submissions": 6,
+        "Avg Teaching Rating": 3.5,
+        "Overall Average": 3.33,
+        "Positive": 2,
+        "Negative": 1,
+        "Most Discussed Theme": "Teaching & explanations"
+      },
+      {
+        "Faculty": "Dr. Suresh Iyer",
+        "Courses": "Engineering Mathematics III",
+        "Submissions": 7,
+        "Avg Teaching Rating": 2.29,
+        "Overall Average": 2.33,
+        "Positive": 0,
+        "Negative": 5,
+        "Most Discussed Theme": "Teaching & explanations"
+      }
+    ],
+    "submissions_per_course": {
+      "Python Programming": 6,
+      "Data Structures": 6,
+      "Database Management Systems": 5,
+      "Operating Systems": 6,
+      "Engineering Mathematics III": 7
+    },
+    "sentiment": {
+      "Positive": 16,
+      "Neutral": 8,
+      "Negative": 6
+    },
+    "rating_distribution": {
+      "course_rating": {
+        "1": 1,
+        "2": 5,
+        "3": 6,
+        "4": 11,
+        "5": 7
+      },
+      "teaching_rating": {
+        "1": 0,
+        "2": 5,
+        "3": 6,
+        "4": 11,
+        "5": 8
+      },
+      "content_rating": {
+        "1": 0,
+        "2": 4,
+        "3": 9,
+        "4": 11,
+        "5": 6
+      }
+    },
+    "top_keywords": [
+      [
+        "examples",
+        11
+      ],
+      [
+        "good",
+        10
+      ],
+      [
+        "lab",
+        9
+      ],
+      [
+        "sessions",
+        7
+      ],
+      [
+        "lectures",
+        6
+      ],
+      [
+        "clear",
+        5
+      ],
+      [
+        "problems",
+        4
+      ],
+      [
+        "practice",
+        4
+      ],
+      [
+        "explained",
+        4
+      ],
+      [
+        "explanations",
+        4
+      ]
+    ],
+    "common_phrases": [
+      [
+        "practice problems",
+        4
+      ],
+      [
+        "good examples",
+        4
+      ],
+      [
+        "clear explanations",
+        4
+      ],
+      [
+        "solved examples",
+        4
+      ],
+      [
+        "lab sessions",
+        3
+      ],
+      [
+        "lectures rushed",
+        3
+      ],
+      [
+        "tutorial sessions",
+        3
+      ],
+      [
+        "lab programs",
+        3
+      ],
+      [
+        "clearly good",
+        2
+      ],
+      [
+        "concepts explained",
+        2
+      ]
+    ],
+    "frequent_comments": [],
+    "themes": [
+      [
+        "Teaching & explanations",
+        19
+      ],
+      [
+        "Examples & practice",
+        15
+      ],
+      [
+        "Labs & practical work",
+        13
+      ],
+      [
+        "Notes & study material",
+        9
+      ],
+      [
+        "Doubt support & interaction",
+        7
+      ],
+      [
+        "Pace of teaching",
+        5
+      ],
+      [
+        "Assignments & workload",
+        4
+      ],
+      [
+        "Exams & evaluation",
+        3
+      ],
+      [
+        "Real-world relevance",
+        2
+      ]
+    ],
+    "common_suggestions": [
+      [
+        "practice problems",
+        4
+      ],
+      [
+        "solved examples",
+        4
+      ],
+      [
+        "lab programs",
+        3
+      ],
+      [
+        "tutorial sessions",
+        2
+      ],
+      [
+        "programs explained",
+        2
+      ],
+      [
+        "practical demonstrations",
+        2
+      ],
+      [
+        "coding exercises",
+        2
+      ]
+    ],
+    "suggestions": [
+      {
+        "suggestion": "Please add more practice problems on trees.",
+        "course_name": "Data Structures",
+        "faculty_name": "Dr. Ramesh Kumar",
+        "feedback_id": "FB0001"
+      },
+      {
+        "suggestion": "More practice problems would help before exams.",
+        "course_name": "Data Structures",
+        "faculty_name": "Dr. Ramesh Kumar",
+        "feedback_id": "FB0002"
+      },
+      {
+        "suggestion": "Please slow down for difficult topics.",
+        "course_name": "Data Structures",
+        "faculty_name": "Dr. Ramesh Kumar",
+        "feedback_id": "FB0003"
+      },
+      {
+        "suggestion": "Should give more time for assignments.",
+        "course_name": "Data Structures",
+        "faculty_name": "Dr. Ramesh Kumar",
+        "feedback_id": "FB0005"
+      },
+      {
+        "suggestion": "Please add more practice problems on recursion.",
+        "course_name": "Data Structures",
+        "faculty_name": "Dr. Ramesh Kumar",
+        "feedback_id": "FB0006"
+      },
+      {
+        "suggestion": "Would like more case studies from industry.",
+        "course_name": "Database Management Systems",
+        "faculty_name": "Prof. Kavitha Rao",
+        "feedback_id": "FB0008"
+      },
+      {
+        "suggestion": "More examples needed for normalization.",
+        "course_name": "Database Management Systems",
+        "faculty_name": "Prof. Kavitha Rao",
+        "feedback_id": "FB0009"
+      },
+      {
+        "suggestion": "Notes could be shared before the lecture.",
+        "course_name": "Database Management Systems",
+        "faculty_name": "Prof. Kavitha Rao",
+        "feedback_id": "FB0010"
+      },
+      {
+        "suggestion": "Please share notes before class.",
+        "course_name": "Database Management Systems",
+        "faculty_name": "Prof. Kavitha Rao",
+        "feedback_id": "FB0011"
+      },
+      {
+        "suggestion": "Need more solved examples.",
+        "course_name": "Engineering Mathematics III",
+        "faculty_name": "Dr. Suresh Iyer",
+        "feedback_id": "FB0012"
+      },
+      {
+        "suggestion": "Please conduct extra tutorial sessions.",
+        "course_name": "Engineering Mathematics III",
+        "faculty_name": "Dr. Suresh Iyer",
+        "feedback_id": "FB0013"
+      },
+      {
+        "suggestion": "More solved examples would make it easier.",
+        "course_name": "Engineering Mathematics III",
+        "faculty_name": "Dr. Suresh Iyer",
+        "feedback_id": "FB0014"
+      },
+      {
+        "suggestion": "Should explain the steps instead of only writing formulas.",
+        "course_name": "Engineering Mathematics III",
+        "faculty_name": "Dr. Suresh Iyer",
+        "feedback_id": "FB0015"
+      },
+      {
+        "suggestion": "Need more practice problems before the internal exam.",
+        "course_name": "Engineering Mathematics III",
+        "faculty_name": "Dr. Suresh Iyer",
+        "feedback_id": "FB0016"
+      },
+      {
+        "suggestion": "Please slow down and give more solved examples.",
+        "course_name": "Engineering Mathematics III",
+        "faculty_name": "Dr. Suresh Iyer",
+        "feedback_id": "FB0017"
+      },
+      {
+        "suggestion": "Lab programs should be explained better.",
+        "course_name": "Operating Systems",
+        "faculty_name": "Prof. Anil Mehta",
+        "feedback_id": "FB0018"
+      },
+      {
+        "suggestion": "Should include more practical demonstrations.",
+        "course_name": "Operating Systems",
+        "faculty_name": "Prof. Anil Mehta",
+        "feedback_id": "FB0019"
+      },
+      {
+        "suggestion": "Syllabus is lengthy, please reduce the workload.",
+        "course_name": "Operating Systems",
+        "faculty_name": "Prof. Anil Mehta",
+        "feedback_id": "FB0020"
+      },
+      {
+        "suggestion": "Should include more practical demonstrations in lab.",
+        "course_name": "Operating Systems",
+        "faculty_name": "Prof. Anil Mehta",
+        "feedback_id": "FB0021"
+      },
+      {
+        "suggestion": "Please provide sample outputs for lab programs.",
+        "course_name": "Operating Systems",
+        "faculty_name": "Prof. Anil Mehta",
+        "feedback_id": "FB0022"
+      },
+      {
+        "suggestion": "Would like more projects.",
+        "course_name": "Python Programming",
+        "faculty_name": "Ms. Priya Nair",
+        "feedback_id": "FB0024"
+      },
+      {
+        "suggestion": "Please add more coding exercises on file handling.",
+        "course_name": "Python Programming",
+        "faculty_name": "Ms. Priya Nair",
+        "feedback_id": "FB0025"
+      },
+      {
+        "suggestion": "More coding exercises before the exam would be better.",
+        "course_name": "Python Programming",
+        "faculty_name": "Ms. Priya Nair",
+        "feedback_id": "FB0027"
+      },
+      {
+        "suggestion": "Need more solved examples and tutorial sessions.",
+        "course_name": "Engineering Mathematics III",
+        "faculty_name": "Dr. Suresh Iyer",
+        "feedback_id": "FB0029"
+      },
+      {
+        "suggestion": "Lab programs should be explained better.",
+        "course_name": "Operating Systems",
+        "faculty_name": "Prof. Anil Mehta",
+        "feedback_id": "FB0030"
+      }
+    ]
+  }
+}

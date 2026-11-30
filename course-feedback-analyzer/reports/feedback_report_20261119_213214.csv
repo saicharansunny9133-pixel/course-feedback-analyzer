@@ -1,0 +1,68 @@
+Course Feedback Summary Report
+Generated on,2026-11-19 21:32:14
+Course filter,All courses
+Faculty filter,All faculty
+
+SUMMARY
+Metric,Value
+Total feedback submissions,30
+Average course rating,3.6
+Average teaching rating,3.73
+Average content rating,3.63
+Overall average rating,3.66
+Highest-rated course,Python Programming
+Lowest-rated course,Engineering Mathematics III
+Positive feedback,16
+Neutral feedback,8
+Negative feedback,6
+
+COURSE-WISE RATINGS
+Course,Faculty,Submissions,Avg Course Rating,Avg Teaching Rating,Avg Content Rating,Overall Average,Positive,Negative
+Python Programming,Ms. Priya Nair,6,4.67,4.67,4.5,4.61,6,0
+Data Structures,Dr. Ramesh Kumar,6,4.17,4.5,3.83,4.17,4,0
+Database Management Systems,Prof. Kavitha Rao,5,4.0,4.0,4.4,4.13,4,0
+Operating Systems,Prof. Anil Mehta,6,3.33,3.5,3.17,3.33,2,1
+Engineering Mathematics III,Dr. Suresh Iyer,7,2.14,2.29,2.57,2.33,0,5
+
+FACULTY-WISE SUMMARY
+Faculty,Courses,Submissions,Avg Teaching Rating,Overall Average,Positive,Negative,Most Discussed Theme
+Ms. Priya Nair,Python Programming,6,4.67,4.61,6,0,Teaching & explanations
+Dr. Ramesh Kumar,Data Structures,6,4.5,4.17,4,0,Teaching & explanations
+Prof. Kavitha Rao,Database Management Systems,5,4.0,4.13,4,0,Labs & practical work
+Prof. Anil Mehta,Operating Systems,6,3.5,3.33,2,1,Teaching & explanations
+Dr. Suresh Iyer,Engineering Mathematics III,7,2.29,2.33,0,5,Teaching & explanations
+
+COMMON THEMES
+Theme,Comments
+Teaching & explanations,19
+Examples & practice,15
+Labs & practical work,13
+Notes & study material,9
+Doubt support & interaction,7
+Pace of teaching,5
+Assignments & workload,4
+Exams & evaluation,3
+Real-world relevance,2
+
+TOP KEYWORDS
+Keyword,Comments
+examples,11
+good,10
+lab,9
+sessions,7
+lectures,6
+clear,5
+problems,4
+practice,4
+explained,4
+explanations,4
+
+COMMON SUGGESTIONS
+Topic,Mentions
+practice problems,4
+solved examples,4
+lab programs,3
+tutorial sessions,2
+programs explained,2
+practical demonstrations,2
+coding exercises,2

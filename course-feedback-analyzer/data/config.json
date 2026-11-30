@@ -1,0 +1,22 @@
+{
+  "app_title": "Course Feedback Analyzer",
+  "institution": "Everyday Innovators College",
+  "rating_min": 1,
+  "rating_max": 5,
+  "min_comment_length": 10,
+  "max_comment_length": 500,
+  "courses": [
+    "Data Structures",
+    "Database Management Systems",
+    "Engineering Mathematics III",
+    "Operating Systems",
+    "Python Programming"
+  ],
+  "faculty": [
+    "Dr. Ramesh Kumar",
+    "Prof. Kavitha Rao",
+    "Dr. Suresh Iyer",
+    "Prof. Anil Mehta",
+    "Ms. Priya Nair"
+  ]
+}
